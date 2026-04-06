@@ -2,7 +2,7 @@
 
 When to use successive (serial), concurrent (parallel), or batch (async/offline) API calls across Gemini, Anthropic, OpenAI, and Together APIs.
 
-## Quick Definitions
+## Definitions
 
 - **Successive (serial)**: Send one request at a time, wait for the response, then send the next.
 - **Concurrent (parallel)**: Send multiple in-flight requests at once (async or threads).
