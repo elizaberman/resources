@@ -350,7 +350,7 @@ while True:
     -H "Content-Type: application/json"
   ```
 
-  Together batch status (SDKs expose `get_batch` / `list_batches`; use a quick one‑liner):
+  Together batch status (SDKs expose `get_batch` / `list_batches`):
   ```bash
   python - <<'PY'
   from together import Together
